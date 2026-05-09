@@ -1,0 +1,17 @@
+/* Hero Background */
+.hero {
+    background: url('/Img/pexels-musaddek-sayek-2152825668-34965367.jpg') center;
+    background-size: cover;
+    height: 700px;
+}
+
+.featured_section{
+   background: rgb(221, 234, 117);
+}
+
+
+
+.guides_section{
+   background: rgb(238, 238, 180);
+}
+
